@@ -1,0 +1,54 @@
+.prediction-container {
+    margin: 20px 0;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.prediction-container h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #333;
+    text-align: left;
+}
+
+.prediction-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.prediction-card {
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+}
+
+.prediction-card h4 {
+    margin: 0 0 15px 0;
+    color: #495057;
+}
+
+.prediction-value {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 0.9em;
+}
+
+.prediction-value .current {
+    color: #666;
+}
+
+.prediction-value .predicted {
+    color: #0066cc;
+    font-weight: 500;
+}
+
+.prediction-chart {
+    width: 100%;
+    height: 200px;
+    margin-top: 15px;
+}
