@@ -1,0 +1,36 @@
+.connection-error {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: #f8d7da;
+    padding: 10px;
+    text-align: center;
+    z-index: 1000;
+}
+
+.connection-error-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.connection-error p {
+    margin: 0;
+    color: #721c24;
+}
+
+.retry-button {
+    padding: 5px 10px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.retry-button:hover {
+    background-color: #c82333;
+}
